@@ -9,7 +9,7 @@
   ],
   "scripts": {
     "build": "tsc",
-    "publish": "npm publish",
+    "prepublishOnly": "npm run build",
     "test": "jest --silent=false --verbose=false"
   },
   "keywords": [
